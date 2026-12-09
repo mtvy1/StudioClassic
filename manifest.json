@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Studio Classic",
   "description": "Return the classic YouTube Studio interface.",
-  "version": "0.0.1",
+  "version": "0.0.3",
   "content_scripts": [
     {
       "matches": ["*://studio.youtube.com/*"],
